@@ -1,0 +1,5 @@
+Esta wiki tem os seguintes objetivos:
+   1. Apresentar os programas utilizados no curso
+   2. Servir como local para se sanar dúvidas relativas ao curso
+
+As listas de exercícios serão postados neste repositório.
